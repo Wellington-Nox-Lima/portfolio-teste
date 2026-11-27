@@ -16,4 +16,4 @@ Depois da abertura, quando o cartão principal estiver visível, o número passa
 
 O fundo usa uma instância do Vanta NET com Three.js, carregada no navegador. O visitante pode pausar a animação; ela não é carregada quando há preferência por movimento reduzido e uma cor estática permanece disponível caso o WebGL falhe.
 
-A malha tem baixa opacidade para preservar a leitura. A capa e os cartões de resultados compartilham a mesma grade, com espaçamento adaptado para telas menores e alinhamento entre as áreas de destaque e texto.
+A malha usa opacidade moderada e véus suaves atrás dos textos para manter a animação perceptível e preservar a leitura. A capa e os cartões de resultados compartilham a mesma grade, com espaçamento adaptado para telas menores e alinhamento entre as áreas de destaque e texto.

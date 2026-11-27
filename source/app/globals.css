@@ -112,7 +112,9 @@ body{isolation:isolate}
 }
 
 /* Reading comfort and shared alignment for the first two sections. */
-.site-background canvas{opacity:.1}
+.site-background canvas{opacity:.24}
+.hero-copy,.intro .section-heading>div,.source-note{position:relative;isolation:isolate}
+.hero-copy::before,.intro .section-heading>div::before,.source-note::before{content:"";position:absolute;z-index:-1;inset:-24px -20px;pointer-events:none;background:radial-gradient(ellipse at center,rgba(247,252,248,.92) 0%,rgba(247,252,248,.72) 45%,rgba(247,252,248,0) 100%)}
 .wrap{width:min(100% - 128px,1312px)}
 .hero{padding-block:64px}
 .hero-location{color:#4f5c53;font-size:11px}

@@ -16,6 +16,17 @@ Portfólio estático de Wellington Lima com apresentação profissional, resulta
 - **Operação:** A versão de teste deve usar endereço separado do site existente. A exportação está em `out/` e depende de hospedagem que sirva `404.html` para páginas inexistentes.
 - **Pendente:** Publicação e confirmação da URL de teste.
 
+### 2026-11-27 — Tornar a malha perceptível
+
+- **Solicitação:** Corrigir a percepção de que o fundo Vanta não aparecia na versão publicada.
+- **Diagnóstico:** Na página publicada, o canvas estava ativo, sem erros no console, mas a opacidade de 10% deixava as linhas muito discretas.
+- **Solução:** Aumentar a opacidade da malha para 24% e aplicar véus suaves atrás dos textos da capa, do título de resultados e da nota da seção.
+- **Decisões:** Preservar a pausa, a preferência por movimento reduzido e a cor de fundo alternativa.
+- **Áreas afetadas:** `app/globals.css` e documentação.
+- **Verificação:** Build estático e inspeção visual da versão publicada.
+- **Operação:** Atualizar a branch `Wellington/portfolio-teste` que alimenta o GitHub Pages.
+- **Pendente:** Confirmar a publicação atualizada.
+
 ## Arquitetura e regras
 
 - Next.js exporta o site como arquivos estáticos; os dados de contato e resultados estão em `data/portfolio.ts`.
